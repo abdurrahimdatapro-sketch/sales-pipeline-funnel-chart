@@ -58,7 +58,7 @@ sales-pipeline-funnel-chart/
 
 ## Interactive Visualization
 
-**Tableau Public:** ADD_YOUR_TABLEAU_PUBLIC_LINK_HERE
+**Tableau Public:** [View Interactive Sales Pipeline Funnel Chart](https://public.tableau.com/app/profile/abdur.rahim5381/viz/SalesPipeline_17960342038610/Sheet1)
 
 ## Project Type
 
